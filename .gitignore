@@ -1,0 +1,3 @@
+config/.env.cloud
+node_modules
+logs/

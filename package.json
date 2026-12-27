@@ -1,0 +1,36 @@
+{
+  "name": "trading-bot",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000t\u0000r\u0000a\u0000d\u0000i\u0000n\u0000g\u0000-\u0000b\u0000o\u0000t\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon --watch src --ext ts --exec tsx src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sivanandhanks/trading-bot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/sivanandhanks/trading-bot/issues"
+  },
+  "homepage": "https://github.com/sivanandhanks/trading-bot#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "upstox-js-sdk": "^2.33.0",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "nodemon": "^3.1.14",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
